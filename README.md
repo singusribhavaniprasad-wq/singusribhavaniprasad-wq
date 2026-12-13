@@ -87,8 +87,8 @@ May 2021 · GPA: 9.5 / 10.0
 ## TECHNICAL SKILLS
 
 <samp>
+  
 Languages: Python · JavaScript · SQL
-
 
 Frontend: HTML · CSS · React.js
 
@@ -107,6 +107,7 @@ AI: Machine Learning · Prompt Engineering · Data Analytics
 ## CERTIFICATIONS
 
 <samp>
+  
 • Wipro TalentNext : DotNet Full Stack course | (July–October 2026)
   
 • Cisco CLP: Python Essentials; Introduction to Networks
