@@ -89,6 +89,7 @@ May 2021 · GPA: 9.5 / 10.0
 <samp>
 Languages: Python · JavaScript · SQL
 
+
 Frontend: HTML · CSS · React.js
 
 Backend: Node.js · Express.js
