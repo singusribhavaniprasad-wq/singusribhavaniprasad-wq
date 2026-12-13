@@ -37,10 +37,12 @@ May 2021 · GPA: 9.5 / 10.0
 
 ## EXPERIENCE
 <samp>
+  
 **Generative AI Virtual Intern — AICTE & EduSkills (Google Cloud)** | Jul 2024 – Sep 2024
 • Successfully completed a 10-week Generative AI Virtual Internship.
 • Gained exposure to Generative AI concepts and technologies through a Google Cloud-provided curriculum.
 • Developed foundational knowledge of emerging AI technologies and their practical applications.
+
   
 **AI-ML Virtual Intern — AICTE & EduSkills (Google for Developers)** | O c t 2024 – Dec 2024
 • Successfully completed a 10-week AI-ML Virtual Internship supported by the India Edu Program.
