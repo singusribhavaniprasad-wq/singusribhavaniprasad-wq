@@ -66,7 +66,7 @@ May 2021 · GPA: 9.5 / 10.0
 
 • Published and maintained the website for real-world use.
   
-**Software Testing & Debugging Intern — OTA Innovations** | [Company Website](https://artscapestudio.in/)
+**Product Testing & Debugging Intern — OTA Innovations** | [Company Website](https://artscapestudio.in/)
 
 • Performed application testing to identify functional issues, bugs, and inconsistencies.
 
