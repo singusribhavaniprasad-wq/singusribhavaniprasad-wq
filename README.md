@@ -39,6 +39,7 @@ May 2021 · GPA: 9.5 / 10.0
 <samp>
   
 **Generative AI Virtual Intern — AICTE & EduSkills (Google Cloud)** | Jul 2024 – Sep 2024
+
 • Successfully completed a 10-week Generative AI Virtual Internship.
 
 • Gained exposure to Generative AI concepts and technologies through a Google Cloud-provided curriculum.
@@ -47,24 +48,37 @@ May 2021 · GPA: 9.5 / 10.0
 
   
 **AI-ML Virtual Intern — AICTE & EduSkills (Google for Developers)** | O c t 2024 – Dec 2024
+
 • Successfully completed a 10-week AI-ML Virtual Internship supported by the India Edu Program.
+
 • Gained foundational exposure to Artificial Intelligence and Machine Learning concepts.
+
 • Explored AI/ML technologies through a structured virtual internship curriculum
   
 **Web Developer — ArtScape Studio** | Live Website
+
 • Designed and developed a website for ArtScape Studio to establish its online presence.
+
 • Built responsive web pages with a focus on user experience, visual presentation, and accessibility.
+
 • Implemented website components and layouts to deliver a smooth browsing experience.
+
 • Published and maintained the website for real-world use.
   
 **Software Testing & Debugging Intern — OTA Innovations** | Company Website
+
 • Performed application testing to identify functional issues, bugs, and inconsistencies.
+
 • Debugged application issues and supported troubleshooting to improve software reliability.
+
 • Tested application functionality and verified expected behavior across different workflows.
+
 • Contributed to identifying and resolving software-related issues.
   
 **LEADERSHIP & POSITIONS OF RESPONSIBILITY**
+
 • IEEE Member — IEEE Educational Society (EdSoc) & IEEE Student Branch (Anurag University)
+
 • Participated in the university's IEEE student organization and educational society. maintainability.
 
 
@@ -91,16 +105,15 @@ AI: Machine Learning · Prompt Engineering · Data Analytics
 ## CERTIFICATIONS
 
 <samp>
-AICTE · AI & Machine Learning Virtual Internship
-Cisco · Python Essentials
-Cisco · Cybersecurity Essentials
-Cisco · Introduction to Networks
-Cisco · Packet Tracer
-Cisco · Meraki Operations
-Oracle · Java Fundamentals
-Oracle · Database Management Systems
-Infosys · Introduction to Python
-Deloitte · Data Analytics Virtual Experience
+• Wipro TalentNext : DotNet Full Stack course | (July–October 2026)
+  
+• Cisco CLP: Python Essentials; Introduction to Networks
+
+• Oracle Certified: Java Fundamentals; Database Management Systems
+
+• Infosys Certified: Introduction to Python
+
+• Deloitte: Data Analytics Virtual Experience
 </samp>
 
 
@@ -119,6 +132,8 @@ Deloitte · Data Analytics Virtual Experience
 
 • LFB Workshop — gained hands-on experience with
   Line Following Bot concepts and implementation.
+
+• **Selected Candidate** — Academic Relationship Executive | Learnflu Nov 2026 | Bengaluru
 </samp>
 
 
