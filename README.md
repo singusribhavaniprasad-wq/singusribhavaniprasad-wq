@@ -17,8 +17,7 @@
 > Building practical AI-powered applications and exploring Generative AI.
 
 I enjoy turning ideas into interactive web applications powered by AI. My current focus is on<br>
-AI/ML, Generative AI, AI agents, full-stack development, and building practical solutions for<br>
-real-world problems. I am continuously learning, experimenting, and improving through hands-on projects.
+AI/ML, Generative AI, AI agents, full-stack development, and building practical solutions for<br>real-world problems. I am continuously learning, experimenting, and improving through hands-on projects.
 
 
 ## EDUCATION
@@ -125,16 +124,13 @@ AI: Machine Learning · Prompt Engineering · Data Analytics
 <samp>
 • Built multiple AI-powered full-stack applications.
 
-• Completed certifications and virtual learning experiences in
-  AI, Cybersecurity, Data Analytics, Python and Java.
+• Completed certifications and virtual learning experiences in AI, Cybersecurity, Data Analytics, Python and Java.
 
 • Regularly practice Data Structures & Algorithms and problem-solving.
 
-• Hands-on experience building AI-powered web applications,
-  Generative AI solutions and interactive software projects.
+• Hands-on experience building AI-powered web applications, Generative AI solutions and interactive software projects.
 
-• LFB Workshop — gained hands-on experience with
-  Line Following Bot concepts and implementation.
+• LFB Workshop — gained hands-on experience with Line Following Bot concepts and implementation.
 
 • **Selected Candidate** — Academic Relationship Executive | Learnflu Nov 2026 | Bengaluru
 </samp>
@@ -143,36 +139,30 @@ AI: Machine Learning · Prompt Engineering · Data Analytics
 <img src="./hd-projects.svg" width="620" alt="projects"/>
 
 **[AI-Powered Software Engineering Assistant](https://ai-senior-engineer.vercel.app/)**  
-<samp>React.js · Next.js · Tailwind CSS · JavaScript · AI API · Vercel</samp>
+<samp>
 
-AI-powered full-stack software engineering assistant designed to help developers
-generate code, explain programming concepts, debug applications and answer
+• **Tech Stack** : React.js · Next.js · Tailwind CSS · JavaScript · AI API · Vercel</samp>
+
+AI-powered full-stack software engineering assistant designed to help developers to generate code, explain programming concepts, debug applications and answer
 technical queries through an interactive conversational interface.
 
-• Integrated Generative AI to provide context-aware coding assistance and
-  support developer productivity.
+• Integrated Generative AI to provide context-aware coding assistance and support developer productivity.
 
-• Designed a responsive and user-friendly interface using React.js and Next.js
-  for seamless interaction across desktop and mobile devices.
+• Designed a responsive and user-friendly interface using React.js and Next.js for seamless interaction across desktop and mobile devices.
 
-• Deployed the application on Vercel with optimized performance, responsive
-  design and a scalable architecture for real-world usage.
+• Deployed the application on Vercel with optimized performance, responsive design and a scalable architecture for real-world usage.
 
 
 **[Multi-Agent Business Research & Strategy Platform](https://multi-agent-business-research-strat.vercel.app/)**  
 <samp>React · Python · LangChain · LangGraph · Generative AI · AI Agents · APIs</samp>
 
-AI-powered multi-agent platform designed to automate business research,
-strategic analysis and generation of actionable business insights.
+AI-powered multi-agent platform designed to automate business research, strategic analysis and generation of actionable business insights.
 
-• Designed specialized AI agents to perform research, data analysis
-  and strategy generation.
+• Designed specialized AI agents to perform research, data analysis and strategy generation.
 
-• Automated the process of collecting and analyzing business and
-  market-related information.
+• Automated the process of collecting and analyzing business and market-related information.
 
-• Generated actionable insights and strategic recommendations using
-  Generative AI.
+• Generated actionable insights and strategic recommendations using Generative AI.
 
 • Built the frontend using React.js and deployed the application on Vercel.
 
@@ -180,6 +170,7 @@ strategic analysis and generation of actionable business insights.
 ## BEYOND CODE
 
 <samp>
+  
 Building AI-powered web applications and software solutions.
 
 Creating AI-generated animations, videos and digital content using prompt engineering.
@@ -187,14 +178,16 @@ Creating AI-generated animations, videos and digital content using prompt engine
 Reading about technology and personal development.
 
 Following Formula 1 and MotoGP motorsports.
+
 </samp>
 
 
 ## HOBBIES
 
 <samp>
-AI & Technology · Prompt Engineering · Digital Content Creation
-· Reading · Formula 1 · MotoGP
+  
+AI & Technology · Prompt Engineering · Digital Content Creation · Reading · Formula 1 · MotoGP
+
 </samp>
 
 
