@@ -47,7 +47,7 @@ May 2021 · GPA: 9.5 / 10.0
 • Developed foundational knowledge of emerging AI technologies and their practical applications.
 
   
-**AI-ML Virtual Intern — AICTE & EduSkills (Google for Developers)** | O c t 2024 – Dec 2024
+**AI-ML Virtual Intern — AICTE & EduSkills (Google for Developers)** | Oct 2024 – Dec 2024
 
 • Successfully completed a 10-week AI-ML Virtual Internship supported by the India Edu Program.
 
@@ -65,7 +65,7 @@ May 2021 · GPA: 9.5 / 10.0
 
 • Published and maintained the website for real-world use.
   
-**Software Testing & Debugging Intern — OTA Innovations** | Company Website
+**Software Testing & Debugging Intern — OTA Innovations** | [Company Website](https://ota-innovations.in/)
 
 • Performed application testing to identify functional issues, bugs, and inconsistencies.
 
