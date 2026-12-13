@@ -154,7 +154,9 @@ technical queries through an interactive conversational interface.
 
 
 **[Multi-Agent Business Research & Strategy Platform](https://multi-agent-business-research-strat.vercel.app/)**  
-<samp>React · Python · LangChain · LangGraph · Generative AI · AI Agents · APIs</samp>
+<samp>
+
+• **Tech Stack** : React · Python · LangChain · LangGraph · Generative AI · AI Agents · APIs</samp>
 
 AI-powered multi-agent platform designed to automate business research, strategic analysis and generation of actionable business insights.
 
@@ -170,6 +172,7 @@ AI-powered multi-agent platform designed to automate business research, strategi
 ## BEYOND CODE
 
 <samp>
+
   
 Building AI-powered web applications and software solutions.
 
