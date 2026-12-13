@@ -55,7 +55,8 @@ May 2021 · GPA: 9.5 / 10.0
 
 • Explored AI/ML technologies through a structured virtual internship curriculum
   
-**Web Developer — ArtScape Studio** | Live Website
+**Web Developer — ArtScape Studio** | [Live Website](https://ota-innovations.in/)
+
 
 • Designed and developed a website for ArtScape Studio to establish its online presence.
 
@@ -65,7 +66,7 @@ May 2021 · GPA: 9.5 / 10.0
 
 • Published and maintained the website for real-world use.
   
-**Software Testing & Debugging Intern — OTA Innovations** | [Company Website](https://ota-innovations.in/)
+**Software Testing & Debugging Intern — OTA Innovations** | [Company Website](https://artscapestudio.in/)
 
 • Performed application testing to identify functional issues, bugs, and inconsistencies.
 
